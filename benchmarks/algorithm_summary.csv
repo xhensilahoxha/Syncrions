@@ -1,0 +1,4 @@
+algorithm,successful_runs,mean_makespan,median_makespan,std_makespan,mean_tardiness,mean_late_jobs,mean_runtime
+Greedy,9,124.111,127.0,46.205,134.333,5.0,0.0
+CP-SAT Makespan,9,58.556,58.0,14.587,109.222,5.444,1.655
+CP-SAT Deadline-Aware,9,74.222,67.0,25.772,3.778,0.778,2.36
