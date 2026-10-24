@@ -156,5 +156,3 @@ python run_experiment.py
 ## Technologies and scope
 
 Syncrion uses **Python**, **Google OR-Tools**, **Streamlit**, **Plotly**, **pandas**, and **pytest**. It is a learning and portfolio project built around **simulated production data**. It demonstrates scheduling and recovery methods rather than controlling a real factory. Using it in production would require real manufacturing data, additional constraints, and broader validation.
-
-ng bei der Produktionsplanung unterstützen kann. Für einen Einsatz in einer realen Fabrik wären zusätzliche Datenanbindungen, betriebliche Randbedingungen und eine umfassende Validierung erforderlich.
