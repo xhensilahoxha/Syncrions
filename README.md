@@ -1,6 +1,6 @@
 # ⬡ Syncrion
 
-**Industrial Production Scheduling and Optimization**
+**Intelligent Production Scheduling & Automation**
 
 Syncrion is a Python application that plans how jobs move through machines in a simulated factory. Each job has operations that must happen in a particular order, and different machines may be able to perform the same operation in different amounts of time.
 
